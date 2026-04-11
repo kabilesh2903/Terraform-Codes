@@ -1,0 +1,14 @@
+# Ignore local terraform state and cache
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Specific file to ignore
+import.tf
+generated*
+
+terraform
+
+# Ignore your local plan files
+*.tfplan
